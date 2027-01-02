@@ -8,7 +8,7 @@
   <rect width="77" height="190" rx="10" fill="#0e1013"/>
   <text x="40" y="28" style="font-size:13px;fill:#eceef1">// 0 contribuciones en 2027</text>
   <text x="40" y="52">ene</text>
-  <rect x="40" y="127" width="10" height="10" rx="2" fill="#1b1d22" style="animation-delay:0.000s"><title>2027-01-01: 0</title></rect>
+  <rect x="40" y="127" width="10" height="10" rx="2" fill="#1b1d22" style="animation-delay:0.000s"><title>2027-01-01: 0</title></rect><rect x="40" y="140" width="10" height="10" rx="2" fill="#1b1d22" style="animation-delay:0.000s"><title>2027-01-02: 0</title></rect>
   <text x="-88" y="174">menos</text>
   <rect x="-42" y="165" width="10" height="10" rx="2" fill="#1b1d22"/><rect x="-29" y="165" width="10" height="10" rx="2" fill="#1e2766"/><rect x="-16" y="165" width="10" height="10" rx="2" fill="#2a3db5"/><rect x="-3" y="165" width="10" height="10" rx="2" fill="#3653f5"/><rect x="10" y="165" width="10" height="10" rx="2" fill="#8394ff"/>
   <text x="27" y="174">más</text>
